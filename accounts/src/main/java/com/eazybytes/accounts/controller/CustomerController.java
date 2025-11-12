@@ -59,7 +59,7 @@ public class CustomerController {
                                                         message = "MobileNumber must be a 10 digits")
                                                 String mobileNumber){
         logger.debug("eazyBank-correlation-id found: {} ", correlationId);
-     CustomerDetailsDto customerDetailsDto=iCustomerService.fetchCustomerDetails(correlationId,mobileNumber);
+     CustomerDetailsDto customerDetailsDto=iCustomerService.fetchCustomerDetails(mobileNumber,correlationId);
      return ResponseEntity.status(HttpStatus.OK).body(customerDetailsDto);
    }
 }
